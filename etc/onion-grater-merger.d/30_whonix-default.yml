@@ -12,7 +12,9 @@
 #### meta end
 
 ---
-- exe-paths:
+- apparmor-profiles:
+    - '*'
+  exe-paths:
     - '*'
   users:
     - '*'
